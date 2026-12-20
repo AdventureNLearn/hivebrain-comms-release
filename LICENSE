@@ -19,3 +19,6 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Current licensing scope: see LICENSE-MITNC.
+MITNC-1.0 applies only to eligible original application software, hub code, build scripts and technical tooling to the extent AdventureNLearn holds relicensing rights. User accounts, sign-in sessions, local configuration, secrets, job payloads, private communications, user data, contributor-owned material, dependencies and third-party components retain their existing rights and permissions. Previously granted MIT rights remain valid.
